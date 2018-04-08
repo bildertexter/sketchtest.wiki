@@ -1,3 +1,1 @@
-# Welcome 
-to the [Text](http://www.dkd.de)
-
+# Welcome the skitchtest-Wiki
